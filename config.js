@@ -2,9 +2,9 @@ import { watchFile, unwatchFile } from 'fs';
 import chalk from 'chalk';
 import { fileURLToPath } from 'url';
 
-global.pairingNumber = 62812345678;
+global.pairingNumber = 6285760333655;
 global.owner = [
-	['62812345678', 'RexxHayanasi', true]
+	['6285760333655', 'VallBot', true]
 ];
 
 global.namebot = 'Elaina-Multidevice';
